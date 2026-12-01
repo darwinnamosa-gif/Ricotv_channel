@@ -2,7 +2,7 @@
   "added": [],
   "overrides": {},
   "removed": [],
-  "version": 121,
+  "version": 122,
   "appUpdate": {
     "versionCode": 105,
     "apkUrl": "https://raw.githubusercontent.com/darwinnamosa-gif/Ricotv_channel/refs/heads/main/releases/RicoTV-code105.apk",
@@ -12,84 +12,44 @@
   },
   "lines": [
     {
-      "u": "yGhUN5WE",
-      "p": "sxFXNnr"
+      "u": "nK4y08kg",
+      "p": "dnw9Pmh"
     },
     {
-      "u": "pbYn1rTD",
-      "p": "hCxC65k"
+      "u": "zJnqUfMt",
+      "p": "mtFNHyS"
     },
     {
-      "u": "sJttuCWy",
-      "p": "drPjbr3"
+      "u": "qqFQUahs",
+      "p": "jTkgsmX"
     },
     {
-      "u": "eXwTRqdz",
-      "p": "f2FhTGN"
+      "u": "dYWuCxf7",
+      "p": "bYGfGn7"
     },
     {
-      "u": "g7nN90E7",
-      "p": "t3YUPB3"
+      "u": "c7dmabt0",
+      "p": "uuN2A9p"
     },
     {
-      "u": "zzAmUC6J",
-      "p": "qAtnJhb"
+      "u": "jJ9J0eS6",
+      "p": "gdRPquQ"
     },
     {
-      "u": "wjM8zNgA",
-      "p": "etxFhRs"
+      "u": "r4kHQwJw",
+      "p": "kTSaExX"
     },
     {
-      "u": "g75eMrAN",
-      "p": "mgejnUP"
+      "u": "x5n8Zwhn",
+      "p": "gcQsrm1"
     },
     {
-      "u": "mpG3bgJS",
-      "p": "bwrRUgJ"
+      "u": "sZ6t7J3Q",
+      "p": "fGBD8r4"
     },
     {
-      "u": "r8jeYMCy",
-      "p": "pwjWXuZ"
-    },
-    {
-      "u": "jtJDfDc1",
-      "p": "j4jUSBt"
-    },
-    {
-      "u": "a36SrAMh",
-      "p": "fJBTbGm"
-    },
-    {
-      "u": "kffZd8Jj",
-      "p": "fsrbsC7"
-    },
-    {
-      "u": "cT6DB0Yj",
-      "p": "gffcM9j"
-    },
-    {
-      "u": "fKnWmERD",
-      "p": "gu956ke"
-    },
-    {
-      "u": "mEpztk8d",
-      "p": "eWc1j6h"
-    },
-    {
-      "u": "up832R5h",
-      "p": "tnawZYH"
-    },
-    {
-      "u": "fbcEER9t",
-      "p": "d9QDYzZ"
-    },
-    {
-      "u": "ahppzWsd",
-      "p": "wjJkm9p"
-    },
-    {
-      "u": "uMM2GmEh",
-      "p": "q64n9qj"
+      "u": "n2Ze2dZa",
+      "p": "jyXSJPN"
     },
     {
       "u": "hZhNYTU7",
@@ -104,5 +64,5 @@
       "p": "c9yBUpQ"
     }
   ],
-  "linesExp": 1796119260000
+  "linesExp": 1796162460000
 }
