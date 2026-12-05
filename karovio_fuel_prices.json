@@ -1,40 +1,35 @@
 {
-  "version": 1,
-  "updated": "2026-11-01",
-  "updatedLabel": "1er novembre 2026",
-  "source": "Relevés presse Casablanca — révision du 1er novembre 2026",
-  "essenceAvg": 15.57,
-  "gasoilAvg": 16.85,
   "brands": [
     {
-      "name": "Afriquia",
-      "gasoil": 16.4,
-      "essence": 15.09
+      "essence": 14.09,
+      "gasoil": 15.2,
+      "name": "Afriquia"
     },
     {
-      "name": "Yoom",
-      "gasoil": 16.89,
-      "essence": 14.99
+      "essence": 14.29,
+      "gasoil": 15.89,
+      "name": "TotalEnergies"
     },
     {
-      "name": "TotalEnergies",
-      "gasoil": 16.99,
-      "essence": 15.69
+      "essence": 14.29,
+      "gasoil": 15.7,
+      "name": "Winxo"
     },
     {
-      "name": "Winxo",
-      "gasoil": 16.95,
-      "essence": 15.38
+      "essence": 14.29,
+      "gasoil": 15.89,
+      "name": "Shell"
     },
     {
-      "name": "Shell",
-      "gasoil": 16.95,
-      "essence": 15.38
-    },
-    {
-      "name": "Petromin",
-      "gasoil": 16.95,
-      "essence": 15.38
+      "essence": 14.29,
+      "gasoil": 15.74,
+      "name": "Petromin"
     }
-  ]
+  ],
+  "essenceAvg": 14.25,
+  "gasoilAvg": 15.68,
+  "source": "Relevés Le360 Casablanca — révision du 1er décembre 2026",
+  "updated": "2026-12-01",
+  "updatedLabel": "1er décembre 2026",
+  "version": 2
 }
