@@ -2,7 +2,7 @@
   "added": [],
   "overrides": {},
   "removed": [],
-  "version": 143,
+  "version": 144,
   "appUpdate": {
     "versionCode": 105,
     "apkUrl": "https://raw.githubusercontent.com/darwinnamosa-gif/Ricotv_channel/refs/heads/main/releases/RicoTV-code105.apk",
@@ -12,85 +12,45 @@
   },
   "lines": [
     {
-      "u": "uJ1S9byG",
-      "p": "bgU55bd"
+      "u": "v3ewxH7Y",
+      "p": "f4aAd6D"
     },
     {
-      "u": "cT1zjNN6",
-      "p": "hyzZzZr"
+      "u": "g3CcYM8J",
+      "p": "cCPY4Yx"
     },
     {
-      "u": "hQdj3zWD",
-      "p": "f7u9gkM"
+      "u": "qex6w4zQ",
+      "p": "fhjbKZE"
     },
     {
-      "u": "rDQNB4mP",
-      "p": "kWeX3Hp"
+      "u": "vgt1GjzH",
+      "p": "fq4M9St"
     },
     {
-      "u": "c1347tpQ",
-      "p": "bWYkRJy"
+      "u": "nNAKsUty",
+      "p": "dnJbd69"
     },
     {
-      "u": "kjyq7ESs",
-      "p": "xH8PYnG"
+      "u": "vNUWDhRN",
+      "p": "tMZ3pYs"
     },
     {
-      "u": "w6C9ytme",
-      "p": "fGutn1t"
+      "u": "mFkCxQrd",
+      "p": "c7Uj786"
     },
     {
-      "u": "c8H0z0jk",
-      "p": "huqUdZk"
+      "u": "n8z6M5pK",
+      "p": "eFJp39t"
     },
     {
-      "u": "gFzGmcgw",
-      "p": "h2qrZm6"
+      "u": "rHb2CzP4",
+      "p": "hzQepg2"
     },
     {
-      "u": "np9JASZ7",
-      "p": "adJ6XaB"
-    },
-    {
-      "u": "y7cfuYBR",
-      "p": "dguDRjN"
-    },
-    {
-      "u": "f26azJMN",
-      "p": "bbX4kd6"
-    },
-    {
-      "u": "wg4G5UpW",
-      "p": "dkWd4gR"
-    },
-    {
-      "u": "dcCsAxqd",
-      "p": "kXxPXsp"
-    },
-    {
-      "u": "rBQx3WcY",
-      "p": "pGG2kms"
-    },
-    {
-      "u": "xaCP7bcN",
-      "p": "cnzrK6M"
-    },
-    {
-      "u": "b3gqtGhh",
-      "p": "g3R8xn7"
-    },
-    {
-      "u": "bHkfWF8a",
-      "p": "gktTmRk"
-    },
-    {
-      "u": "jdX2ZRAg",
-      "p": "gAaRKP7"
-    },
-    {
-      "u": "sWc6uNc6",
-      "p": "bdqM8Yd"
+      "u": "ezmRWZnP",
+      "p": "cWytfGQ"
     }
   ],
-  "linesExp": 1797199440000
+  "linesExp": 1797242580000
 }
