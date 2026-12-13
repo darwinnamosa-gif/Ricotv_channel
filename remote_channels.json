@@ -2,7 +2,7 @@
   "added": [],
   "overrides": {},
   "removed": [],
-  "version": 141,
+  "version": 142,
   "appUpdate": {
     "versionCode": 105,
     "apkUrl": "https://raw.githubusercontent.com/darwinnamosa-gif/Ricotv_channel/refs/heads/main/releases/RicoTV-code105.apk",
@@ -12,85 +12,45 @@
   },
   "lines": [
     {
-      "u": "pXqy2Z0M",
-      "p": "f1UQCTz"
+      "u": "uJ1S9byG",
+      "p": "bgU55bd"
     },
     {
-      "u": "rJRMzXRf",
-      "p": "sGpWbGy"
+      "u": "cT1zjNN6",
+      "p": "hyzZzZr"
     },
     {
-      "u": "xnWqKdCe",
-      "p": "dMZpd93"
+      "u": "hQdj3zWD",
+      "p": "f7u9gkM"
     },
     {
-      "u": "kp4HseRu",
-      "p": "a29Ktup"
+      "u": "rDQNB4mP",
+      "p": "kWeX3Hp"
     },
     {
-      "u": "eCWbSeGC",
-      "p": "anxNngr"
+      "u": "c1347tpQ",
+      "p": "bWYkRJy"
     },
     {
-      "u": "ksayksBg",
-      "p": "jYY8927"
+      "u": "kjyq7ESs",
+      "p": "xH8PYnG"
     },
     {
-      "u": "x0AGhpWx",
-      "p": "cNtJ8wP"
+      "u": "w6C9ytme",
+      "p": "fGutn1t"
     },
     {
-      "u": "dEFh5sZ4",
-      "p": "cQDF7rn"
+      "u": "c8H0z0jk",
+      "p": "huqUdZk"
     },
     {
-      "u": "nFe7ZsWA",
-      "p": "cSU8WQb"
+      "u": "gFzGmcgw",
+      "p": "h2qrZm6"
     },
     {
-      "u": "su3pD3Dq",
-      "p": "dh9r4MX"
-    },
-    {
-      "u": "vj4Zaq50",
-      "p": "dXRJuTx"
-    },
-    {
-      "u": "sKUnuxng",
-      "p": "jMNqgC7"
-    },
-    {
-      "u": "jpqbaAPC",
-      "p": "hJw69AQ"
-    },
-    {
-      "u": "kKZCNzCY",
-      "p": "pjR8KKC"
-    },
-    {
-      "u": "z6Chj8Ke",
-      "p": "f3djmAr"
-    },
-    {
-      "u": "vddQ05jN",
-      "p": "gRzQp99"
-    },
-    {
-      "u": "kdCtFJRt",
-      "p": "d84w3tN"
-    },
-    {
-      "u": "tndHTtUz",
-      "p": "qWq7exk"
-    },
-    {
-      "u": "zSsytqGF",
-      "p": "caA8UQS"
-    },
-    {
-      "u": "4uMhWUuR",
-      "p": "3nFq5B3"
+      "u": "np9JASZ7",
+      "p": "adJ6XaB"
     }
   ],
-  "linesExp": 1797156120000
+  "linesExp": 1797199440000
 }
