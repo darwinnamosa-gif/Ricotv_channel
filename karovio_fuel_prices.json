@@ -7,29 +7,29 @@
     },
     {
       "essence": 14.29,
-      "gasoil": 15.89,
+      "gasoil": 15.69,
       "name": "TotalEnergies"
     },
     {
-      "essence": 14.29,
-      "gasoil": 15.7,
+      "essence": 14.06,
+      "gasoil": 15.17,
       "name": "Winxo"
     },
     {
       "essence": 14.29,
-      "gasoil": 15.89,
+      "gasoil": 15.2,
       "name": "Shell"
     },
     {
       "essence": 14.29,
-      "gasoil": 15.74,
+      "gasoil": 15.2,
       "name": "Petromin"
     }
   ],
-  "essenceAvg": 14.25,
-  "gasoilAvg": 15.68,
-  "source": "Relevés Le360 Casablanca — révision du 1er décembre 2026",
-  "updated": "2026-12-01",
-  "updatedLabel": "1er décembre 2026",
-  "version": 2
+  "essenceAvg": 14.2,
+  "gasoilAvg": 15.29,
+  "source": "Relevés Le360 Casablanca — révision du 16 décembre 2026",
+  "updated": "2026-12-16",
+  "updatedLabel": "16 décembre 2026",
+  "version": 3
 }
