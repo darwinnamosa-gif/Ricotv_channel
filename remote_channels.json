@@ -2,7 +2,7 @@
   "added": [],
   "overrides": {},
   "removed": [],
-  "version": 177,
+  "version": 178,
   "appUpdate": {
     "versionCode": 105,
     "apkUrl": "https://raw.githubusercontent.com/darwinnamosa-gif/Ricotv_channel/refs/heads/main/releases/RicoTV-code105.apk",
@@ -50,6 +50,46 @@
     {
       "u": "b7p2n9N4",
       "p": "dUfS4wY"
+    },
+    {
+      "u": "uhE1eNBX",
+      "p": "kpRU3ph"
+    },
+    {
+      "u": "vZQT4b3k",
+      "p": "paFCpyX"
+    },
+    {
+      "u": "rQfKapjZ",
+      "p": "qP3jzZh"
+    },
+    {
+      "u": "eBtm1Pwt",
+      "p": "p5GDfWQ"
+    },
+    {
+      "u": "zcHzf0ab",
+      "p": "cj1eZWa"
+    },
+    {
+      "u": "wYGQUctP",
+      "p": "gTWY6JR"
+    },
+    {
+      "u": "cUsanbFQ",
+      "p": "pJDaRwj"
+    },
+    {
+      "u": "uSkJr9W3",
+      "p": "a7Tpm6f"
+    },
+    {
+      "u": "z4sy3Jkm",
+      "p": "a9bQJgn"
+    },
+    {
+      "u": "c1zZTWw4",
+      "p": "aBcTCAu"
     }
   ],
   "linesExp": 1798322460000
