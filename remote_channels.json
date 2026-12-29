@@ -2,7 +2,7 @@
   "added": [],
   "overrides": {},
   "removed": [],
-  "version": 185,
+  "version": 186,
   "appUpdate": {
     "versionCode": 105,
     "apkUrl": "https://raw.githubusercontent.com/darwinnamosa-gif/Ricotv_channel/refs/heads/main/releases/RicoTV-code105.apk",
@@ -12,45 +12,85 @@
   },
   "lines": [
     {
-      "u": "mZgmEbxK",
-      "p": "hKrkGSx"
+      "u": "fw8efkUc",
+      "p": "nYFuZBf"
     },
     {
-      "u": "rWg4xYNg",
-      "p": "kybHsqn"
+      "u": "pYz7QgUG",
+      "p": "c9gkE8X"
     },
     {
-      "u": "vCmr1KAU",
-      "p": "dq55eb4"
+      "u": "zSa34egU",
+      "p": "h7h5SRS"
     },
     {
-      "u": "tQGhGbqS",
-      "p": "pyKGp5P"
+      "u": "cHf996Z1",
+      "p": "pjQJ48Z"
     },
     {
-      "u": "rcqZrr4w",
-      "p": "ehnYuFN"
+      "u": "vQK2SyDf",
+      "p": "gUW2XzD"
     },
     {
-      "u": "6mDFxZgJ",
-      "p": "Z3B5p3x"
+      "u": "mws1m8pb",
+      "p": "dWjM221"
     },
     {
-      "u": "8t2Qg5qY",
-      "p": "YdQhZt4"
+      "u": "nNr8pZJU",
+      "p": "mpK4tEM"
     },
     {
-      "u": "7Z3Xq9J7",
-      "p": "e2xJz8t"
+      "u": "jtkEHM1U",
+      "p": "t9WHm6R"
     },
     {
-      "u": "Y8xHm3Zt",
-      "p": "4cZ6fYt"
+      "u": "mbUDzCWn",
+      "p": "p3MPTQz"
     },
     {
-      "u": "t5gU4yT8",
-      "p": "8pLk3nR"
+      "u": "d7Jp1nkd",
+      "p": "rF9fSAC"
+    },
+    {
+      "u": "k5q8p2z4",
+      "p": "w6x9n3m7"
+    },
+    {
+      "u": "a4f7d9s2",
+      "p": "g8h5j3k6"
+    },
+    {
+      "u": "v9b4n7m2",
+      "p": "q5w8e3r6"
+    },
+    {
+      "u": "t6y9u3i8",
+      "p": "o5p2a7s4"
+    },
+    {
+      "u": "d9f3g6h8",
+      "p": "j2k5l7z4"
+    },
+    {
+      "u": "x3c6v9b2",
+      "p": "n5m8q4w7"
+    },
+    {
+      "u": "e7r4t9y2",
+      "p": "u6i3o8p5"
+    },
+    {
+      "u": "s2d5f8g4",
+      "p": "h7j9k3l6"
+    },
+    {
+      "u": "z4x7c9v3",
+      "p": "b6n2m5q8"
+    },
+    {
+      "u": "w9e2r5t8",
+      "p": "y4u7i3o6"
     }
   ],
-  "linesExp": 1798538520000
+  "linesExp": 1798581660000
 }
