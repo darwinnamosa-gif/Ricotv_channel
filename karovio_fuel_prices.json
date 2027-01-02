@@ -1,35 +1,35 @@
 {
   "brands": [
     {
-      "essence": 14.09,
-      "gasoil": 15.2,
+      "essence": 13.97,
+      "gasoil": 14.95,
       "name": "Afriquia"
     },
     {
-      "essence": 14.29,
-      "gasoil": 15.69,
+      "essence": 14.19,
+      "gasoil": 15.21,
       "name": "TotalEnergies"
     },
     {
-      "essence": 14.06,
-      "gasoil": 15.17,
+      "essence": 13.94,
+      "gasoil": 14.92,
       "name": "Winxo"
     },
     {
-      "essence": 14.29,
-      "gasoil": 15.2,
+      "essence": 13.99,
+      "gasoil": 14.96,
       "name": "Shell"
     },
     {
-      "essence": 14.29,
-      "gasoil": 15.2,
+      "essence": 13.99,
+      "gasoil": 14.96,
       "name": "Petromin"
     }
   ],
-  "essenceAvg": 14.2,
-  "gasoilAvg": 15.29,
-  "source": "Relevés Le360 Casablanca — révision du 16 décembre 2026",
-  "updated": "2026-12-16",
-  "updatedLabel": "16 décembre 2026",
-  "version": 3
+  "essenceAvg": 14.02,
+  "gasoilAvg": 15.0,
+  "source": "Relevés Le360 Casablanca — révision du 1er janvier 2027",
+  "updated": "2027-01-01",
+  "updatedLabel": "1er janvier 2027",
+  "version": 4
 }
